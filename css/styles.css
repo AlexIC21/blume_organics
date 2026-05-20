@@ -31,6 +31,10 @@ body {
   line-height: 1.6;
 }
 
+body.promo-open {
+  overflow: hidden;
+}
+
 img {
   display: block;
   max-width: 100%;
@@ -510,6 +514,10 @@ h3 {
   align-items: center;
   justify-content: center;
   padding: 24px;
+}
+
+.promo-modal[hidden] {
+  display: none !important;
 }
 
 .promo-modal.is-visible {

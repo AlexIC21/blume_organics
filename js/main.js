@@ -103,13 +103,17 @@ function cerrarPromo() {
   if (!promoModal) return;
   promoModal.classList.remove("is-visible");
   promoModal.setAttribute("aria-hidden", "true");
+  promoModal.hidden = true;
+  document.body.classList.remove("promo-open");
   sessionStorage.setItem(promoSessionKey, "true");
 }
 
 function abrirPromo() {
   if (!promoModal || sessionStorage.getItem(promoSessionKey) === "true") return;
+  promoModal.hidden = false;
   promoModal.classList.add("is-visible");
   promoModal.setAttribute("aria-hidden", "false");
+  document.body.classList.add("promo-open");
 }
 
 promoCloseButtons.forEach((boton) => {
