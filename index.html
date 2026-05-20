@@ -52,6 +52,7 @@
         <button class="filter-btn" type="button" data-categoria="Cremas">Cremas</button>
         <button class="filter-btn" type="button" data-categoria="Labios">Labios</button>
         <button class="filter-btn" type="button" data-categoria="Maquillaje">Maquillaje</button>
+        <button class="filter-btn filter-promo" type="button" data-categoria="Promos">Promos</button>
       </div>
 
       <div id="lista-productos" class="product-grid" aria-live="polite"></div>
@@ -101,6 +102,24 @@
     </div>
     <p class="copyright">&copy; 2026 BLUME. Todos los derechos reservados.</p>
   </footer>
+
+  <div class="promo-modal" id="promo-dia-madre" aria-hidden="true">
+    <div class="promo-modal-backdrop" data-promo-close></div>
+    <section class="promo-modal-content" role="dialog" aria-modal="true" aria-labelledby="promo-title">
+      <button class="promo-close" type="button" aria-label="Cerrar promoción" data-promo-close>×</button>
+      <img class="promo-image" src="assets/img/promos/dia-madre.jpeg" alt="Promoción Día de la Madre BLUME">
+      <div class="promo-body">
+        <p class="eyebrow">Promoción especial</p>
+        <h2 id="promo-title">Especial Día de la Madre</h2>
+        <p class="promo-price">3 cremas por Bs 100</p>
+        <p class="promo-text">Jazmín, Manzanilla y Rosas en una presentación especial para mamá.</p>
+        <div class="promo-actions">
+          <a class="btn btn-primary" href="https://wa.me/59169586493?text=Hola,%20me%20interesa%20la%20promoci%C3%B3n%20del%20D%C3%ADa%20de%20la%20Madre:%20las%203%20cremas%20por%20Bs%20100.%20%C2%BFEst%C3%A1%20disponible?" target="_blank" rel="noopener">Comprar promoción</a>
+          <button class="btn promo-later" type="button" data-promo-close>Ver más tarde</button>
+        </div>
+      </div>
+    </section>
+  </div>
 
   <script src="js/productos.js"></script>
   <script src="js/main.js"></script>
