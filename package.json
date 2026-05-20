@@ -1,0 +1,18 @@
+{
+  "name": "blume",
+  "version": "1.0.0",
+  "description": "Frontend estatico para BLUME, una marca de cosmetica natural artesanal.",
+  "main": "index.html",
+  "scripts": {
+    "start:dev": "vite --host 0.0.0.0 --port 5173",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "vite": "^8.0.13"
+  }
+}

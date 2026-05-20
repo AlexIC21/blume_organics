@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BLUME | Cosmética Natural</title>
+  <meta name="description" content="BLUME, catálogo de cosmética natural artesanal con productos para piel, labios y maquillaje.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="topbar">BLUME · Un toque de color y bienestar</div>
+
+  <header class="site-header">
+    <div class="header-main">
+      <a class="brand" href="index.html" aria-label="Ir al inicio de BLUME">
+        <img src="assets/img/logo.jpeg" alt="Logo BLUME" class="brand-logo">
+        <span>BLUME</span>
+      </a>
+
+      <label class="search-box" for="buscador">
+        <span class="sr-only">Buscar productos</span>
+        <input type="search" id="buscador" placeholder="Buscar producto...">
+      </label>
+
+      <a class="btn btn-whatsapp" href="https://wa.me/59169586493" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+
+    <nav class="nav-menu" aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#productos">Productos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero hero-image-only" id="inicio" aria-label="Banner principal de BLUME">
+      <img class="hero-banner-image" src="assets/img/banner.jpeg" alt="Banner principal de BLUME">
+    </section>
+
+    <section class="products-section" id="productos">
+      <div class="section-heading">
+        <p class="eyebrow">Catálogo BLUME</p>
+        <h2>PRODUCTOS</h2>
+        <p>Cuida tu piel con productos naturales, delicados y hechos con amor.</p>
+      </div>
+
+      <div class="filters" aria-label="Filtros por categoría">
+        <button class="filter-btn active" type="button" data-categoria="Todos">Todos</button>
+        <button class="filter-btn" type="button" data-categoria="Cremas">Cremas</button>
+        <button class="filter-btn" type="button" data-categoria="Labios">Labios</button>
+        <button class="filter-btn" type="button" data-categoria="Maquillaje">Maquillaje</button>
+      </div>
+
+      <div id="lista-productos" class="product-grid" aria-live="polite"></div>
+      <p id="mensaje-vacio" class="empty-message" hidden>No se encontraron productos con el filtro actual.</p>
+    </section>
+
+    <section class="contact-section" id="contacto">
+      <div class="contact-card">
+        <div>
+          <p class="eyebrow">Estamos para ayudarte</p>
+          <h2>CONTÁCTANOS</h2>
+          <p class="contact-intro">Consulta disponibilidad, recomendaciones o pedidos personalizados por nuestros canales oficiales.</p>
+        </div>
+
+        <div class="contact-links">
+          <a href="https://www.instagram.com/blume_organics" target="_blank" rel="noopener">
+            <span>Instagram</span>
+            @blume_organics
+          </a>
+          <a href="https://www.facebook.com/blume.organicsbo" target="_blank" rel="noopener">
+            <span>Facebook</span>
+            blume.organicsbo
+          </a>
+          <a href="https://wa.me/59169586493" target="_blank" rel="noopener">
+            <span>WhatsApp</span>
+            69586493
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="assets/img/logo.jpeg" alt="Logo BLUME" class="footer-logo">
+        <div>
+          <strong>BLUME</strong>
+          <p>Un toque de color y bienestar</p>
+        </div>
+      </div>
+      <div class="footer-contact">
+        <a href="https://www.instagram.com/blume_organics" target="_blank" rel="noopener">Instagram: @blume_organics</a>
+        <a href="https://www.facebook.com/blume.organicsbo" target="_blank" rel="noopener">Facebook: blume.organicsbo</a>
+        <a href="https://wa.me/59169586493" target="_blank" rel="noopener">WhatsApp: 69586493</a>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 BLUME. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="js/productos.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
